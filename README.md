@@ -135,7 +135,7 @@ Ensure you have the following in your `backend/.env`:
 Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
-This project is licensed under the ISC License.
+This project is licensed under the Apache 2.0 License.
 
 ---
 *Created with ❤️ for community safety.*
